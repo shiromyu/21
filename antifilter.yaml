@@ -533108,6 +533108,7 @@ payload:
  - DOMAIN-SUFFIX,deffchonki-review.lordhdfilm.lol
  - DOMAIN-SUFFIX,deffchonki-ru.livebal.lol
  - DOMAIN-SUFFIX,deffchonki-ru.lordfilmh.vu
+ - DOMAIN-SUFFIX,deffchonki-ru.serialy.baby
  - DOMAIN-SUFFIX,deffchonki-serial.skin
  - DOMAIN-SUFFIX,deffchonki-sezon.hair
  - DOMAIN-SUFFIX,deffchonki-stream.lordfilm1.you
@@ -1382227,6 +1382228,7 @@ payload:
  - DOMAIN-SUFFIX,primetime-info.vkvideo.lol
  - DOMAIN-SUFFIX,primetime-info.wikipedia.monster
  - DOMAIN-SUFFIX,primetime-info.zanaflex.live
+ - DOMAIN-SUFFIX,primetime-king.lordserialgrim.vu
  - DOMAIN-SUFFIX,primetime-king.lordserialpan.vu
  - DOMAIN-SUFFIX,primetime-kino.24h.baby
  - DOMAIN-SUFFIX,primetime-kino.24h.quest
@@ -1382254,6 +1382256,7 @@ payload:
  - DOMAIN-SUFFIX,primetime-last.dzen.vu
  - DOMAIN-SUFFIX,primetime-last.filmz.homes
  - DOMAIN-SUFFIX,primetime-last.karlikinos.cfd
+ - DOMAIN-SUFFIX,primetime-last.lorddetective.biz
  - DOMAIN-SUFFIX,primetime-like.lordall.lol
  - DOMAIN-SUFFIX,primetime-like.lorddesktop.lol
  - DOMAIN-SUFFIX,primetime-like.ntvfree.autos
@@ -1382550,12 +1382553,14 @@ payload:
  - DOMAIN-SUFFIX,primetime-teaser.lordwow.lol
  - DOMAIN-SUFFIX,primetime-teaser.lrdflm.quest
  - DOMAIN-SUFFIX,primetime-teaser.mp4filmy.lol
+ - DOMAIN-SUFFIX,primetime-top.lordserialkhan.lol
  - DOMAIN-SUFFIX,primetime-top.ntvfree.monster
  - DOMAIN-SUFFIX,primetime-trending.lorddetective.biz
  - DOMAIN-SUFFIX,primetime-trending.lordexclusive.lol
  - DOMAIN-SUFFIX,primetime-trending.lordserialpan.vu
  - DOMAIN-SUFFIX,primetime-trending.lordvariable.lol
  - DOMAIN-SUFFIX,primetime-trending.okko-smotrim.click
+ - DOMAIN-SUFFIX,primetime-uhd.24hour.lol
  - DOMAIN-SUFFIX,primetime-uhd.8xmovies.baby
  - DOMAIN-SUFFIX,primetime-uhd.lord-serial.monster
  - DOMAIN-SUFFIX,primetime-uhd.lordserialpro.vu
