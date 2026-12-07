@@ -1562,6 +1562,7 @@ payload:
  - DOMAIN-SUFFIX,0476-casino.buzz
  - DOMAIN-SUFFIX,0476.buzz
  - DOMAIN-SUFFIX,047717.win
+ - DOMAIN-SUFFIX,047e8.clubseria.monster
  - DOMAIN-SUFFIX,047maxslots.com
  - DOMAIN-SUFFIX,048.casino
  - DOMAIN-SUFFIX,048.ua
@@ -14443,6 +14444,7 @@ payload:
  - DOMAIN-SUFFIX,13mbc.lord16v.sbs
  - DOMAIN-SUFFIX,13mbj.lord220sp.mom
  - DOMAIN-SUFFIX,13mbx.lord399fb.mom
+ - DOMAIN-SUFFIX,13mcu.lord83m.sbs
  - DOMAIN-SUFFIX,13mea.lord38r.motorcycles
  - DOMAIN-SUFFIX,13mee.lord49n.autos
  - DOMAIN-SUFFIX,13megaweb.at
@@ -397122,6 +397124,7 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-clip.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-cloud.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-copy.kinoteatr.co
+ - DOMAIN-SUFFIX,by-the-way-copy.lordz.my
  - DOMAIN-SUFFIX,by-the-way-crisp.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-duplicate.movy.horse
  - DOMAIN-SUFFIX,by-the-way-dynamic.iiiiiilordiiii.lol
@@ -397162,9 +397165,12 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-lordserial.kinoguru.co
  - DOMAIN-SUFFIX,by-the-way-lordserial.okko-smotrim.click
  - DOMAIN-SUFFIX,by-the-way-media.kinoteatr.co
+ - DOMAIN-SUFFIX,by-the-way-media.lordz.my
+ - DOMAIN-SUFFIX,by-the-way-mega.kinoguru.co
  - DOMAIN-SUFFIX,by-the-way-mega.lord-sts.lol
  - DOMAIN-SUFFIX,by-the-way-mega.lordec.horse
  - DOMAIN-SUFFIX,by-the-way-mp4.iiiiiilordiiii.lol
+ - DOMAIN-SUFFIX,by-the-way-mp4.kinoguru.co
  - DOMAIN-SUFFIX,by-the-way-nachalo.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-net.lordz.my
  - DOMAIN-SUFFIX,by-the-way-new.3kino.xyz
@@ -397216,9 +397222,11 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-ru.lordaw.click
  - DOMAIN-SUFFIX,by-the-way-ruhd1080.lordz.my
  - DOMAIN-SUFFIX,by-the-way-save.lord-sts.lol
+ - DOMAIN-SUFFIX,by-the-way-season.kinoguru.co
  - DOMAIN-SUFFIX,by-the-way-season.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-season.okko-smotrim.click
  - DOMAIN-SUFFIX,by-the-way-share.iiiiiilordiiii.lol
+ - DOMAIN-SUFFIX,by-the-way-show.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-show.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-silver.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-spoiler.kinoafisha.vu
@@ -926638,6 +926646,7 @@ payload:
  - DOMAIN-SUFFIX,krasota-omska.ru
  - DOMAIN-SUFFIX,krasota-podolsk.ru
  - DOMAIN-SUFFIX,krasota-rybinsk.ru
+ - DOMAIN-SUFFIX,krasota.lordserialelite.lat
  - DOMAIN-SUFFIX,krasota23.ru
  - DOMAIN-SUFFIX,krasota24.space
  - DOMAIN-SUFFIX,krasota51.ru
@@ -1245172,6 +1245181,7 @@ payload:
  - DOMAIN-SUFFIX,otkrytyy-brak-serial-2023-720-1080-09czi.newlordlife100.quest
  - DOMAIN-SUFFIX,otkrytyy-brak-serial-2023-720-1080-09urv.tvlordbest33.cyou
  - DOMAIN-SUFFIX,otkrytyy-brak-serial-2023-720-1080-09xvd.superlordcity.homes
+ - DOMAIN-SUFFIX,otkrytyy-brak-serial-2023-720-1080-16qgg.tvlordbest33.cyou
  - DOMAIN-SUFFIX,otkrytyy-brak-serial-2023-v2-09gqc.tvlordspot2025.buzz
  - DOMAIN-SUFFIX,otkrytyy-brak.lordfilm-ru1.rest
  - DOMAIN-SUFFIX,otkrytyy-brak.lordserial-cinema.rest
@@ -1382298,10 +1382308,12 @@ payload:
  - DOMAIN-SUFFIX,primetime-lordserial.lordserialdark.vu
  - DOMAIN-SUFFIX,primetime-lordserial.lordsmooth.lol
  - DOMAIN-SUFFIX,primetime-lordserial.pialapokerqq.biz
+ - DOMAIN-SUFFIX,primetime-lordserial.ruserial.cfd
  - DOMAIN-SUFFIX,primetime-lordserial.seria.my
  - DOMAIN-SUFFIX,primetime-lordserial.serial24.lol
  - DOMAIN-SUFFIX,primetime-lordserial.soft-it.biz
  - DOMAIN-SUFFIX,primetime-lordserial.tadalafil.quest
+ - DOMAIN-SUFFIX,primetime-lordserial.topskill.biz
  - DOMAIN-SUFFIX,primetime-mp4.loord.quest
  - DOMAIN-SUFFIX,primetime-mp4.lord-serial.quest
  - DOMAIN-SUFFIX,primetime-mp4.lord6.mom
@@ -1476702,6 +1476714,7 @@ payload:
  - DOMAIN-SUFFIX,ru1.kinokrad-tv.top
  - DOMAIN-SUFFIX,ru1.kinokrad.cam
  - DOMAIN-SUFFIX,ru1.kinokrad.click
+ - DOMAIN-SUFFIX,ru1.kinokrad2026.link
  - DOMAIN-SUFFIX,ru1.kinokrad7.cam
  - DOMAIN-SUFFIX,ru1.kinokrad7.top
  - DOMAIN-SUFFIX,ru1.kinokradhd.top
@@ -1545637,6 +1545650,7 @@ payload:
  - DOMAIN-SUFFIX,slovo-pacana.cialiswtab.monster
  - DOMAIN-SUFFIX,slovo-pacana.kinopoisk.vu
  - DOMAIN-SUFFIX,slovo-pacana.lord5.net
+ - DOMAIN-SUFFIX,slovo-pacana.lordserialelite.lat
  - DOMAIN-SUFFIX,slovo-pacana.megogo.email
  - DOMAIN-SUFFIX,slovo-pacana.net
  - DOMAIN-SUFFIX,slovo-pacana.org
