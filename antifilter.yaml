@@ -5613,6 +5613,7 @@ payload:
  - DOMAIN-SUFFIX,1.hd1080.ws
  - DOMAIN-SUFFIX,1.hdkinogo.ru
  - DOMAIN-SUFFIX,1.hdkinolife.fun
+ - DOMAIN-SUFFIX,1.hdkinoseria.store
  - DOMAIN-SUFFIX,1.hdkinostore.online
  - DOMAIN-SUFFIX,1.hdlava.com
  - DOMAIN-SUFFIX,1.hdnovinki.online
@@ -168302,6 +168303,8 @@ payload:
  - DOMAIN-SUFFIX,211222.tartugi.pro
  - DOMAIN-SUFFIX,211223.tartugi.pro
  - DOMAIN-SUFFIX,211225.tartugi.net
+ - DOMAIN-SUFFIX,211226.tartugi.me
+ - DOMAIN-SUFFIX,211226.tartugi.name
  - DOMAIN-SUFFIX,2113.casino
  - DOMAIN-SUFFIX,2114.casino
  - DOMAIN-SUFFIX,2115.casino
@@ -170281,6 +170284,8 @@ payload:
  - DOMAIN-SUFFIX,221225.torrent24.name
  - DOMAIN-SUFFIX,221225.torrent24.org
  - DOMAIN-SUFFIX,221226.lol
+ - DOMAIN-SUFFIX,221226.tartugi.me
+ - DOMAIN-SUFFIX,221226.tartugi.name
  - DOMAIN-SUFFIX,2212l.casino
  - DOMAIN-SUFFIX,2213.casino
  - DOMAIN-SUFFIX,2213.piratbit.fun
@@ -172607,6 +172612,8 @@ payload:
  - DOMAIN-SUFFIX,231225.tartugi.site
  - DOMAIN-SUFFIX,231225.torrent24.name
  - DOMAIN-SUFFIX,231225.torrent24.org
+ - DOMAIN-SUFFIX,231226.tartugi.me
+ - DOMAIN-SUFFIX,231226.tartugi.name
  - DOMAIN-SUFFIX,2313.casino
  - DOMAIN-SUFFIX,231312.torrent24.name
  - DOMAIN-SUFFIX,231312.tortugi.net
@@ -174910,6 +174917,8 @@ payload:
  - DOMAIN-SUFFIX,241225.tartugi.site
  - DOMAIN-SUFFIX,241225.torrent24.name
  - DOMAIN-SUFFIX,241225.torrent24.org
+ - DOMAIN-SUFFIX,241226.tartugi.me
+ - DOMAIN-SUFFIX,241226.tartugi.name
  - DOMAIN-SUFFIX,2412zerkalo.casino
  - DOMAIN-SUFFIX,2413.casino
  - DOMAIN-SUFFIX,2413.svetacdn.in
@@ -178271,6 +178280,8 @@ payload:
  - DOMAIN-SUFFIX,251225.tartugi.site
  - DOMAIN-SUFFIX,251225.torrent24.name
  - DOMAIN-SUFFIX,251225.torrent24.org
+ - DOMAIN-SUFFIX,251226.tartugi.me
+ - DOMAIN-SUFFIX,251226.tartugi.name
  - DOMAIN-SUFFIX,2513.casino
  - DOMAIN-SUFFIX,2514.casino
  - DOMAIN-SUFFIX,2515.casino
@@ -180323,6 +180334,7 @@ payload:
  - DOMAIN-SUFFIX,261225.torrent24.name
  - DOMAIN-SUFFIX,261225.torrent24.org
  - DOMAIN-SUFFIX,261226.lol
+ - DOMAIN-SUFFIX,261226.tartugi.me
  - DOMAIN-SUFFIX,2612d.casino
  - DOMAIN-SUFFIX,2614.casino
  - DOMAIN-SUFFIX,26143.casino
@@ -349295,6 +349307,7 @@ payload:
  - DOMAIN-SUFFIX,backrooms-prem.lordfullhd.biz
  - DOMAIN-SUFFIX,backrooms-prem.lordhq.lol
  - DOMAIN-SUFFIX,backrooms-prem.lordintro.lol
+ - DOMAIN-SUFFIX,backrooms-prem.lordon.lol
  - DOMAIN-SUFFIX,backrooms-prem.lordr.horse
  - DOMAIN-SUFFIX,backrooms-prem.lordserialcoral.lol
  - DOMAIN-SUFFIX,backrooms-prem.lordserialghost.vu
@@ -420700,6 +420713,7 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-episode.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-exclusive.lord-ivi.lol
  - DOMAIN-SUFFIX,by-the-way-fast.iiiiiilordiiii.lol
+ - DOMAIN-SUFFIX,by-the-way-film.lordfilmset.click
  - DOMAIN-SUFFIX,by-the-way-filmhigh.lordfilmset.click
  - DOMAIN-SUFFIX,by-the-way-final.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-flick.iiiiiilordiiii.lol
@@ -420785,6 +420799,7 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-post.kinoguru.co
  - DOMAIN-SUFFIX,by-the-way-prem.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-prem.lordz.my
+ - DOMAIN-SUFFIX,by-the-way-premier.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-premiere.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-prev.lordaw.click
  - DOMAIN-SUFFIX,by-the-way-prime.lordfilmset.click
@@ -420813,6 +420828,7 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-spot.lordec.horse
  - DOMAIN-SUFFIX,by-the-way-start.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-start.lordz.my
+ - DOMAIN-SUFFIX,by-the-way-stream.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-stream.lordaw.click
  - DOMAIN-SUFFIX,by-the-way-stream.lordz.my
  - DOMAIN-SUFFIX,by-the-way-stream.okko-smotrim.click
@@ -420842,10 +420858,12 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-video.lordaw.click
  - DOMAIN-SUFFIX,by-the-way-video.lordz.my
  - DOMAIN-SUFFIX,by-the-way-videoshow.iiiiiilordiiii.lol
+ - DOMAIN-SUFFIX,by-the-way-videoshow.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-view.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-view.lordaw.click
  - DOMAIN-SUFFIX,by-the-way-view.lordec.horse
  - DOMAIN-SUFFIX,by-the-way-view.lordz.my
+ - DOMAIN-SUFFIX,by-the-way-volume.lordfilmset.click
  - DOMAIN-SUFFIX,by-the-way-vse.kinoteatr.co
  - DOMAIN-SUFFIX,by-the-way-watch.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way-watch.kinoteatr.co
@@ -420859,6 +420877,7 @@ payload:
  - DOMAIN-SUFFIX,by-the-way-zlodey.iiiiiilordiiii.lol
  - DOMAIN-SUFFIX,by-the-way.lord-sts.lol
  - DOMAIN-SUFFIX,by-the-way.lordec.horse
+ - DOMAIN-SUFFIX,by-the-way.lordfilmset.click
  - DOMAIN-SUFFIX,by-trend.com
  - DOMAIN-SUFFIX,by-votl.world
  - DOMAIN-SUFFIX,by-yana.ru
@@ -979290,6 +979309,7 @@ payload:
  - DOMAIN-SUFFIX,kstati-new16.lordshou.com
  - DOMAIN-SUFFIX,kstati-new17.lordshou.com
  - DOMAIN-SUFFIX,kstati-new18.lordshou.com
+ - DOMAIN-SUFFIX,kstati-new19-hot.lordshou.com
  - DOMAIN-SUFFIX,kstati-new19-star.lordshou.com
  - DOMAIN-SUFFIX,kstati-new19-stream.lordshou.com
  - DOMAIN-SUFFIX,kstati-new2.lordshou.com
@@ -1193156,6 +1193176,7 @@ payload:
  - DOMAIN-SUFFIX,mnogojalob.ru
  - DOMAIN-SUFFIX,mnogokinahd.fun
  - DOMAIN-SUFFIX,mnogokinahd.online
+ - DOMAIN-SUFFIX,mnogokinatv.online
  - DOMAIN-SUFFIX,mnogokino.club
  - DOMAIN-SUFFIX,mnogokino.xyz
  - DOMAIN-SUFFIX,mnogoklassniki.ru
@@ -1774179,6 +1774200,7 @@ payload:
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-35.lordfilm2.fyi
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-36.lordfilm2.fyi
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-37.lordfilm2.fyi
+ - DOMAIN-SUFFIX,vampiry-srednej-polosy-39.lordfilm7.art
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-4.lord-2.com
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-4.lord-tnt.net
  - DOMAIN-SUFFIX,vampiry-srednej-polosy-4.lord1.black
